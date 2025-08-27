@@ -1,0 +1,4 @@
+./CLIENT/node_modules/
+./SERVER/node_modules/
+./CLIENT/*.json
+./SERVER/*.json

@@ -1,0 +1,1 @@
+((j.second-(j.second%2==0?0:1))/2)*j.second;
